@@ -1,6 +1,7 @@
 # 📊 Previsão de Churn de Clientes com Machine Learning
 
-🔗 [Abrir no Google Colab](COLE_AQUI_SEU_LINK_DO_COLAB)
+🔗 [Abrir no Google Colab](https://colab.research.google.com/drive/1tgIWWv-K3aS7_Qd6x9tY-Nua-_MpPPgp#scrollTo=jnT2mdJrL1Py)
+
 
 ---
 
@@ -12,35 +13,37 @@ Desenvolver um modelo de Machine Learning capaz de prever a probabilidade de can
 
 ## 🧠 Problema de Negócio
 
-Empresas que trabalham com serviços recorrentes precisam identificar clientes com maior risco de cancelamento para atuar de forma preventiva.
+Empresas que trabalham com serviços recorrentes enfrentam desafios na retenção de clientes.
 
-A retenção de clientes é essencial para manter receita e reduzir custos de aquisição, tornando a previsão de churn uma ferramenta estratégica.
+A perda de clientes impacta diretamente a receita, tornando essencial identificar antecipadamente quais clientes têm maior risco de cancelamento.
 
 ---
 
 ## 📊 Principais Insights
 
-* O modelo foi capaz de identificar padrões relacionados ao cancelamento de clientes
-* Variáveis relacionadas ao tipo de contrato e cobrança apresentam forte influência no churn
-* Clientes com determinados perfis apresentam maior probabilidade de cancelamento
+* O modelo atingiu aproximadamente **79% de acurácia**
+* Há maior facilidade em identificar clientes que não cancelam
+* A identificação de churn (classe 1) é mais difícil, indicando possível desbalanceamento
+* Características relacionadas a contrato e cobrança influenciam o cancelamento
 
 ---
 
 ## 📌 Aplicação Prática
 
-O modelo desenvolvido pode ser utilizado para identificar clientes com maior risco de cancelamento, permitindo a criação de estratégias de retenção mais eficazes.
+O modelo pode ser utilizado para identificar clientes com maior risco de cancelamento, permitindo que a empresa atue de forma preventiva.
 
-Com base nessas previsões, a empresa pode atuar de forma preventiva, reduzindo churn e aumentando a retenção de clientes.
+Com isso, é possível desenvolver estratégias de retenção, reduzir churn e aumentar a receita.
 
 ---
 
 ## 🔍 Análise Realizada
 
 * Análise inicial dos dados
-* Tratamento de variáveis
-* Transformação de dados categóricos
+* Tratamento de valores inconsistentes
+* Conversão de variáveis
+* Codificação de variáveis categóricas
 * Treinamento de modelo de Machine Learning
-* Avaliação de desempenho
+* Avaliação com métricas de classificação
 
 ---
 
@@ -55,7 +58,7 @@ Com base nessas previsões, a empresa pode atuar de forma preventiva, reduzindo 
 
 ## 🚀 Sobre o Projeto
 
-Projeto desenvolvido como parte da minha transição para a área de Data Science, com foco em aplicação prática de Machine Learning em problemas reais de negócio.
+Projeto desenvolvido como parte da minha transição para a área de Data Science, com foco na aplicação prática de Machine Learning em problemas reais de negócio.
 
 ---
 
