@@ -1,7 +1,6 @@
 # 📊 Previsão de Churn de Clientes com Machine Learning
 
-🔗 [Abrir no Google Colab](https://colab.research.google.com/drive/1tgIWWv-K3aS7_Qd6x9tY-Nua-_MpPPgp#scrollTo=jnT2mdJrL1Py)
-
+🔗 [Abrir no Google Colab](https://colab.research.google.com/drive/1tgIWWv-K3aS7_Qd6x9tY-Nua-_MpPPgp)
 
 ---
 
@@ -15,16 +14,16 @@ Desenvolver um modelo de Machine Learning capaz de prever a probabilidade de can
 
 Empresas que trabalham com serviços recorrentes enfrentam desafios na retenção de clientes.
 
-A perda de clientes impacta diretamente a receita, tornando essencial identificar antecipadamente quais clientes têm maior risco de cancelamento.
+A perda de clientes impacta diretamente a receita, tornando essencial identificar antecipadamente quais clientes possuem maior risco de cancelamento.
 
 ---
 
 ## 📊 Principais Insights
 
 * O modelo atingiu aproximadamente **79% de acurácia**
-* Há maior facilidade em identificar clientes que não cancelam
-* A identificação de churn (classe 1) é mais difícil, indicando possível desbalanceamento
-* Características relacionadas a contrato e cobrança influenciam o cancelamento
+* Há melhor desempenho na identificação de clientes que não cancelam
+* A identificação de churn (classe 1) apresenta maior dificuldade, indicando possível desbalanceamento
+* Variáveis relacionadas a contrato e cobrança influenciam o cancelamento
 
 ---
 
@@ -32,7 +31,7 @@ A perda de clientes impacta diretamente a receita, tornando essencial identifica
 
 O modelo pode ser utilizado para identificar clientes com maior risco de cancelamento, permitindo que a empresa atue de forma preventiva.
 
-Com isso, é possível desenvolver estratégias de retenção, reduzir churn e aumentar a receita.
+Com base nessas previsões, é possível desenvolver estratégias de retenção, reduzir churn e aumentar a receita.
 
 ---
 
